@@ -1,0 +1,30 @@
+[project]
+name = "worldcup-prediction"
+version = "0.1.0"
+description = "World Cup prediction and simulation project"
+authors = [
+    {name = "User", email = "user@example.com"},
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "pyarrow",
+    "scikit-learn",
+    "statsmodels",
+    "matplotlib",
+    "jupyter",
+    "kaggle",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+pythonpath = [
+    "src",
+]
+testpaths = [
+    "tests",
+]
